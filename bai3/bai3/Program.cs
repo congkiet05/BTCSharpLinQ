@@ -15,9 +15,9 @@ namespace SapXepLINQ
                                      .Select(int.Parse)
                                      .ToList();
 
-            var sortedNumbers = numbers.OrderBy(n => n).ToList();
+            var sortedNumbers = numbers.OrderByDescending(n => n).ToList();
 
-            Console.WriteLine("\nDanh sach sau khi sap xep tang dan:");
+            Console.WriteLine("\nDanh sach sau khi sap xep giam dan:");
             Console.WriteLine(string.Join(" -> ", sortedNumbers));
 
             Console.ReadKey();
