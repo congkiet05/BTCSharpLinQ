@@ -12,18 +12,9 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            bool coSinhVienRot = students.Any(s => s.Score < 5);
+            double diemTrungBinh = students.Any() ? students.Average(s => s.Score) : 0;
 
-            Console.WriteLine(coSinhVienRot
-                ? "Co sinh vien rot mon!"
-                : "Khong co sinh vien rot mon!");
-
-            if (coSinhVienRot)
-            {
-                var dsRot = students.Where(s => s.Score < 5).ToList();
-                Console.WriteLine("Danh sach sinh vien rot:");
-                dsRot.ForEach(sv => Console.WriteLine($"- {sv.Name} ({sv.Score} diem)"));
-            }
+            Console.WriteLine($"Diem trung binh cua ca lop la: {diemTrungBinh:F2}");
 
             Console.ReadKey();
         }
