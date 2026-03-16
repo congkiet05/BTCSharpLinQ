@@ -12,20 +12,9 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            var sinhVienGioi = students.Where(s => s.Score >= 8).ToList();
+            List<string> names = students.Select(s => s.Name).ToList();
 
-            Console.WriteLine("--- Danh sach sinh vien gioi (Score >= 8) ---");
-            if (sinhVienGioi.Count > 0)
-            {
-                foreach (var sv in sinhVienGioi)
-                {
-                    Console.WriteLine($"ID: {sv.Id} | Ten: {sv.Name} | Diem: {sv.Score}");
-                }
-            }
-            else
-            {
-                Console.WriteLine("Khong co sinh vien nao dat yeu cau.");
-            }
+            Console.WriteLine(string.Join(" ", names));
 
             Console.ReadKey();
         }
