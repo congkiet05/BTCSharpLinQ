@@ -50,11 +50,12 @@
               "Title": "Student.cs",
               "DocumentMoniker": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Student.cs",
               "RelativeDocumentMoniker": "bai8\\Student.cs",
-              "ToolTip": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Student.cs",
-              "RelativeToolTip": "bai8\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "ToolTip": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Student.cs*",
+              "RelativeToolTip": "bai8\\Student.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T12:31:13.678Z"
+              "WhenOpened": "2026-03-16T12:31:13.678Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -62,9 +63,9 @@
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Program.cs",
               "RelativeDocumentMoniker": "bai8\\Program.cs",
-              "ToolTip": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Program.cs*",
-              "RelativeToolTip": "bai8\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "ToolTip": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Program.cs",
+              "RelativeToolTip": "bai8\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-16T12:30:01.302Z",
               "EditorCaption": ""

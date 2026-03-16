@@ -12,9 +12,13 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            List<string> names = students.Select(s => s.Name).ToList();
+            var sortedStudents = students.OrderByDescending(s => s.Score).ToList();
 
-            Console.WriteLine(string.Join(" ", names));
+            Console.WriteLine("--- Danh sach sinh vien (Diem giam dan) ---");
+            foreach (var sv in sortedStudents)
+            {
+                Console.WriteLine(sv.ToString());
+            }
 
             Console.ReadKey();
         }

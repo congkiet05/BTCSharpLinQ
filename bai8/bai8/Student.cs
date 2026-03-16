@@ -11,5 +11,9 @@ namespace bai8
         public int Id { get; set; }
         public string Name { get; set; }
         public double Score { get; set; }
+        public override string ToString()
+        {
+            return $"ID: {Id,-5} | Ten: {Name,-10} | Diem: {Score}";
+        }
     }
 }
