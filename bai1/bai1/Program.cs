@@ -10,7 +10,7 @@ namespace SuDungLINQ
         {
             List<int> numbers = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8 };
 
-            List<int> evenNumbers = numbers.Where(n => n % 2 == 0).ToList();
+            List<int> evenNumbers = numbers.Where(n => n>5).ToList();
 
             Console.WriteLine("Cac so chan trong danh sach la:");
             Console.WriteLine(string.Join(", ", evenNumbers));
