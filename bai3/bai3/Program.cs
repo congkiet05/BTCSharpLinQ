@@ -15,11 +15,10 @@ namespace SapXepLINQ
                                      .Select(int.Parse)
                                      .ToList();
 
-            Console.WriteLine("Danh sach goc: " + string.Join(", ", numbers));
+            // Sử dụng LINQ .Count() với điều kiện số chẵn (n % 2 == 0)
+            int soLuongChan = numbers.Count(n => n % 2 == 0);
 
-            List<int> squares = numbers.Select(n => n * n).ToList();
-
-            Console.WriteLine("Danh sach binh phuong: " + string.Join(", ", squares));
+            Console.WriteLine($"Co tat ca {soLuongChan} so chan.");
 
             Console.ReadKey();
         }
