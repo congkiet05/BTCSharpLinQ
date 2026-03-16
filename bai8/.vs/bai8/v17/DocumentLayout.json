@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{904FC21F-CEF5-49B1-91AD-79ADDB42E416}|bai8\\bai8.csproj|d:\\hk225\\csharp\\btcsharplinq\\bai8\\bai8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{904FC21F-CEF5-49B1-91AD-79ADDB42E416}|bai8\\bai8.csproj|solutionrelative:bai8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{904FC21F-CEF5-49B1-91AD-79ADDB42E416}|bai8\\bai8.csproj|d:\\hk225\\csharp\\btcsharplinq\\bai8\\bai8\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{904FC21F-CEF5-49B1-91AD-79ADDB42E416}|bai8\\bai8.csproj|solutionrelative:bai8\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,13 +46,26 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Student.cs",
+              "RelativeDocumentMoniker": "bai8\\Student.cs",
+              "ToolTip": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Student.cs",
+              "RelativeToolTip": "bai8\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T12:31:13.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Program.cs",
               "RelativeDocumentMoniker": "bai8\\Program.cs",
               "ToolTip": "D:\\HK225\\CSHARP\\BTCSharpLinQ\\bai8\\bai8\\Program.cs",
               "RelativeToolTip": "bai8\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-16T12:30:01.302Z",
               "EditorCaption": ""
