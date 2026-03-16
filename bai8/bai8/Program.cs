@@ -12,16 +12,17 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            Student firstGoodStudent = students.FirstOrDefault(s => s.Score > 7);
+            bool coSinhVienRot = students.Any(s => s.Score < 5);
 
-            if (firstGoodStudent != null)
+            Console.WriteLine(coSinhVienRot
+                ? "Co sinh vien rot mon!"
+                : "Khong co sinh vien rot mon!");
+
+            if (coSinhVienRot)
             {
-                Console.WriteLine($"Sinh vien dau tien co diem > 7 la: {firstGoodStudent.Name}");
-                Console.WriteLine($"Diem: {firstGoodStudent.Score}");
-            }
-            else
-            {
-                Console.WriteLine("Khong tim thay sinh vien nao co diem > 7.");
+                var dsRot = students.Where(s => s.Score < 5).ToList();
+                Console.WriteLine("Danh sach sinh vien rot:");
+                dsRot.ForEach(sv => Console.WriteLine($"- {sv.Name} ({sv.Score} diem)"));
             }
 
             Console.ReadKey();
