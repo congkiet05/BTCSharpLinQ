@@ -12,12 +12,12 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            var sortedStudents = students.OrderByDescending(s => s.Score).ToList();
+            var topStudent = students.MaxBy(s => s.Score);
 
-            Console.WriteLine("--- Danh sach sinh vien (Diem giam dan) ---");
-            foreach (var sv in sortedStudents)
+            if (topStudent != null)
             {
-                Console.WriteLine(sv.ToString());
+                Console.WriteLine($"Sinh vien xuat sac nhat la: {topStudent.Name}");
+                Console.WriteLine($"Voi so diem: {topStudent.Score}");
             }
 
             Console.ReadKey();
