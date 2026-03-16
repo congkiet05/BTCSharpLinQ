@@ -12,9 +12,17 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            int soLuong = students.Count(s => s.Score >= 7);
+            Student firstGoodStudent = students.FirstOrDefault(s => s.Score > 7);
 
-            Console.WriteLine($"So sinh vien co diem tu 7 tro len la: {soLuong}");
+            if (firstGoodStudent != null)
+            {
+                Console.WriteLine($"Sinh vien dau tien co diem > 7 la: {firstGoodStudent.Name}");
+                Console.WriteLine($"Diem: {firstGoodStudent.Score}");
+            }
+            else
+            {
+                Console.WriteLine("Khong tim thay sinh vien nao co diem > 7.");
+            }
 
             Console.ReadKey();
         }
