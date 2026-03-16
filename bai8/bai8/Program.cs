@@ -12,13 +12,9 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            var topStudent = students.MaxBy(s => s.Score);
+            int soLuong = students.Count(s => s.Score >= 7);
 
-            if (topStudent != null)
-            {
-                Console.WriteLine($"Sinh vien xuat sac nhat la: {topStudent.Name}");
-                Console.WriteLine($"Voi so diem: {topStudent.Score}");
-            }
+            Console.WriteLine($"So sinh vien co diem tu 7 tro len la: {soLuong}");
 
             Console.ReadKey();
         }
