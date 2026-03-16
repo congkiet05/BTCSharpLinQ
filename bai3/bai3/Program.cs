@@ -16,9 +16,9 @@ namespace SapXepLINQ
                                      .ToList();
 
             // Sử dụng LINQ .Count() với điều kiện số chẵn (n % 2 == 0)
-            int soLuongChan = numbers.Count(n => n % 2 == 0);
+            bool hasLonHon10 = numbers.Any(n => n > 10);
 
-            Console.WriteLine($"Co tat ca {soLuongChan} so chan.");
+            Console.WriteLine(hasLonHon10 ? "co phan tu lon hon 10":"khong co phan tu lon hon 10");
 
             Console.ReadKey();
         }
