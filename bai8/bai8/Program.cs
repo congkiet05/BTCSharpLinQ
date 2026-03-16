@@ -12,20 +12,12 @@
                 new Student { Id = 4, Name = "Dung", Score = 7 } 
             };
 
-            var groupedStudents = students.GroupBy(s => {
-                if (s.Score >= 8) return "Giỏi";
-                if (s.Score >= 6) return "Khá";
-                return "Trung bình";
-            });
+            var top3 = students.OrderByDescending(s => s.Score)
+                               .Take(3)
+                               .ToList();
 
-            foreach (var group in groupedStudents)
-            {
-                Console.WriteLine($"\n--- Nhóm: {group.Key} ({group.Count()} sinh viên) ---");
-                foreach (var sv in group)
-                {
-                    Console.WriteLine($"- {sv.Name}: {sv.Score}");
-                }
-            }
+            Console.WriteLine("--- Top 3 sinh vien co diem cao nhat ---");
+            top3.ForEach(sv => Console.WriteLine($"{sv.Name} - {sv.Score} diem"));
 
             Console.ReadKey();
         }
